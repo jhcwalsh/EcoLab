@@ -66,6 +66,31 @@ Set `PYTHONPATH=src` in the task environment or switch to editable install later
 
 Inside Streamlit, the app now exposes a separate Daily Update route at `pages/1_Daily_Update.py`.
 
+## Git helpers
+
+Use the helper script below to stage, commit, and push the current branch in one step:
+
+```powershell
+.\scripts\publish.ps1 -Message "Add new macro series"
+```
+
+If you omit `-Message`, the script uses a timestamped default commit message.
+
+## Branch workflow
+
+Use feature branches for Codex work instead of committing directly to `main`:
+
+```powershell
+.\scripts\start-codex-branch.ps1 -Name "add-credit-dashboard"
+```
+
+That creates a branch like `codex/add-credit-dashboard` from `main` and switches to it. A simple workflow is:
+
+1. Start a branch with `.\scripts\start-codex-branch.ps1`.
+2. Ask Codex to make changes on that branch.
+3. Publish with `.\scripts\publish.ps1 -Message "..."`
+4. Open a pull request from the branch into `main`.
+
 ## Notes on sources
 
 - World Bank API is open and does not require an API key.
