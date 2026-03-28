@@ -1,0 +1,424 @@
+[database]
+path = "data/econ_finance.db"
+
+[[world_bank]]
+series_id = "NY.GDP.MKTP.CD"
+title = "GDP (current US$)"
+category = "Growth"
+units = "current USD"
+country = "all"
+
+[[world_bank]]
+series_id = "NY.GDP.PCAP.CD"
+title = "GDP per capita (current US$)"
+category = "Growth"
+units = "current USD"
+country = "all"
+
+[[world_bank]]
+series_id = "FP.CPI.TOTL.ZG"
+title = "Inflation, consumer prices (annual %)"
+category = "Inflation"
+units = "percent"
+country = "all"
+
+[[world_bank]]
+series_id = "SL.UEM.TOTL.ZS"
+title = "Unemployment, total (% of total labor force)"
+category = "Labor"
+units = "percent"
+country = "all"
+
+[[world_bank]]
+series_id = "NE.EXP.GNFS.ZS"
+title = "Exports of goods and services (% of GDP)"
+category = "Trade"
+units = "percent of GDP"
+country = "all"
+
+[[world_bank]]
+series_id = "SP.POP.TOTL"
+title = "Population, total"
+category = "Demographics"
+units = "people"
+country = "all"
+
+[[world_bank]]
+series_id = "SL.TLF.TOTL.IN"
+title = "Labor force, total"
+category = "Labor"
+units = "people"
+country = "all"
+
+[[world_bank]]
+series_id = "NE.GDI.TOTL.ZS"
+title = "Gross capital formation (% of GDP)"
+category = "Investment"
+units = "percent of GDP"
+country = "all"
+
+[[world_bank]]
+series_id = "BX.KLT.DINV.WD.GD.ZS"
+title = "Foreign direct investment, net inflows (% of GDP)"
+category = "Investment"
+units = "percent of GDP"
+country = "all"
+
+[[treasury]]
+series_id = "avg_interest_total_marketable"
+title = "Average Interest Rate on Total Marketable Treasury Debt"
+category = "Rates"
+units = "percent"
+endpoint = "v2/accounting/od/avg_interest_rates"
+date_field = "record_date"
+value_field = "avg_interest_rate_amt"
+filters = "security_desc:eq:Total Marketable"
+
+[[treasury]]
+series_id = "avg_interest_total_interest_bearing"
+title = "Average Interest Rate on Total Interest-Bearing Debt"
+category = "Rates"
+units = "percent"
+endpoint = "v2/accounting/od/avg_interest_rates"
+date_field = "record_date"
+value_field = "avg_interest_rate_amt"
+filters = "security_desc:eq:Total Interest-bearing Debt"
+
+[[fred]]
+series_id = "GDP"
+title = "US Real Gross Domestic Product"
+category = "Growth"
+units = "billions of chained 2017 dollars"
+
+[[fred]]
+series_id = "CPIAUCSL"
+title = "US Consumer Price Index for All Urban Consumers"
+category = "Inflation"
+units = "index 1982-1984=100"
+
+[[fred]]
+series_id = "UNRATE"
+title = "US Unemployment Rate"
+category = "Labor"
+units = "percent"
+
+[[fred]]
+series_id = "FEDFUNDS"
+title = "Effective Federal Funds Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "DFF"
+title = "Effective Federal Funds Daily Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "SOFR"
+title = "Secured Overnight Financing Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "DGS2"
+title = "2-Year Treasury Constant Maturity Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "DGS5"
+title = "5-Year Treasury Constant Maturity Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "DGS10"
+title = "10-Year Treasury Constant Maturity Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "DGS30"
+title = "30-Year Treasury Constant Maturity Rate"
+category = "Rates"
+units = "percent"
+
+[[fred]]
+series_id = "PAYEMS"
+title = "All Employees, Total Nonfarm"
+category = "Labor"
+units = "thousands of persons"
+
+[[fred]]
+series_id = "INDPRO"
+title = "Industrial Production Index"
+category = "Production"
+units = "index 2017=100"
+
+[[fred]]
+series_id = "M2SL"
+title = "M2 Money Supply"
+category = "Money"
+units = "billions of dollars"
+
+[[fred]]
+series_id = "PCEPI"
+title = "Personal Consumption Expenditures Price Index"
+category = "Inflation"
+units = "index 2017=100"
+
+[[fred]]
+series_id = "HOUST"
+title = "Housing Starts: Total New Privately Owned Housing Units Started"
+category = "Housing"
+units = "thousands of units"
+
+[[fred]]
+series_id = "UMCSENT"
+title = "University of Michigan: Consumer Sentiment"
+category = "Sentiment"
+units = "index"
+
+[[fred]]
+series_id = "AAA"
+title = "Moody's Seasoned Aaa Corporate Bond Yield"
+category = "Bond"
+units = "percent"
+
+[[fred]]
+series_id = "BAA"
+title = "Moody's Seasoned Baa Corporate Bond Yield"
+category = "Bond"
+units = "percent"
+
+[[fred]]
+series_id = "AAA10Y"
+title = "Moody's Seasoned Aaa Corporate Bond Minus 10-Year Treasury"
+category = "Bond Spread"
+units = "percent"
+
+[[fred]]
+series_id = "BAA10Y"
+title = "Moody's Seasoned Baa Corporate Bond Minus 10-Year Treasury"
+category = "Bond Spread"
+units = "percent"
+
+[[fred]]
+series_id = "BAMLH0A0HYM2"
+title = "ICE BofA US High Yield Index Option-Adjusted Spread"
+category = "High Yield"
+units = "percent"
+
+[[fred]]
+series_id = "BAMLH0A0HYM2EY"
+title = "ICE BofA US High Yield Index Effective Yield"
+category = "High Yield"
+units = "percent"
+
+[[oecd]]
+series_id = "usa_cli"
+title = "United States OECD Composite Leading Indicator"
+category = "Leading Indicators"
+units = "index"
+dataset = "OECD.SDD.STES,DSD_STES@DF_CLI"
+key = "USA.M.LI.IX._Z.AA.IX._Z.H"
+frequency_hint = "monthly"
+
+[[oecd]]
+series_id = "usa_bci"
+title = "United States OECD Composite Business Confidence"
+category = "Sentiment"
+units = "index"
+dataset = "OECD.SDD.STES,DSD_STES@DF_CLI"
+key = "USA.M.BCICP.IX._Z.AA.IX._Z.H"
+frequency_hint = "monthly"
+
+[[oecd]]
+series_id = "usa_cci"
+title = "United States OECD Composite Consumer Confidence"
+category = "Sentiment"
+units = "index"
+dataset = "OECD.SDD.STES,DSD_STES@DF_CLI"
+key = "USA.M.CCICP.IX._Z.AA.IX._Z.H"
+frequency_hint = "monthly"
+
+[[oecd]]
+series_id = "usa_reference_gdp"
+title = "United States OECD Reference Series (GDP)"
+category = "Growth"
+units = "index"
+dataset = "OECD.SDD.STES,DSD_STES@DF_CLI"
+key = "USA.M.RS.IX._Z.NOR.IX._Z.H"
+frequency_hint = "monthly"
+
+[[oecd]]
+series_id = "usa_share_prices"
+title = "United States OECD Share Prices"
+category = "Equities"
+units = "index"
+dataset = "OECD.SDD.STES,DSD_STES@DF_CLI"
+key = "USA.M.LOCOSP.IX._Z.NOR.IX._Z.H"
+frequency_hint = "monthly"
+
+[[ecb]]
+series_id = "usd_eur_reference"
+title = "US dollar/Euro ECB reference exchange rate"
+category = "FX"
+units = "USD per EUR"
+flow_ref = "EXR"
+key = "D.USD.EUR.SP00.A"
+frequency_hint = "daily"
+
+[[ecb]]
+series_id = "gbp_eur_reference"
+title = "Pound sterling/Euro ECB reference exchange rate"
+category = "FX"
+units = "GBP per EUR"
+flow_ref = "EXR"
+key = "D.GBP.EUR.SP00.A"
+frequency_hint = "daily"
+
+[[ecb]]
+series_id = "jpy_eur_reference"
+title = "Japanese yen/Euro ECB reference exchange rate"
+category = "FX"
+units = "JPY per EUR"
+flow_ref = "EXR"
+key = "D.JPY.EUR.SP00.A"
+frequency_hint = "daily"
+
+[[ecb]]
+series_id = "chf_eur_reference"
+title = "Swiss franc/Euro ECB reference exchange rate"
+category = "FX"
+units = "CHF per EUR"
+flow_ref = "EXR"
+key = "D.CHF.EUR.SP00.A"
+frequency_hint = "daily"
+
+[[market]]
+ticker = "^GSPC"
+title = "S&P 500"
+category = "Equities"
+units = "index"
+
+[[market]]
+ticker = "^IXIC"
+title = "Nasdaq Composite"
+category = "Equities"
+units = "index"
+
+[[market]]
+ticker = "SPY"
+title = "SPDR S&P 500 ETF"
+category = "ETF"
+units = "USD"
+
+[[market]]
+ticker = "TLT"
+title = "iShares 20+ Year Treasury Bond ETF"
+category = "Fixed Income"
+units = "USD"
+
+[[market]]
+ticker = "GLD"
+title = "SPDR Gold Shares"
+category = "Commodities"
+units = "USD"
+
+[[market]]
+ticker = "BTC-USD"
+title = "Bitcoin USD"
+category = "Crypto"
+units = "USD"
+
+[[market]]
+ticker = "EURUSD=X"
+title = "EUR/USD"
+category = "FX"
+units = "USD per EUR"
+
+[[market]]
+ticker = "GBPUSD=X"
+title = "GBP/USD"
+category = "FX"
+units = "USD per GBP"
+
+[[market]]
+ticker = "JPY=X"
+title = "USD/JPY"
+category = "FX"
+units = "JPY per USD"
+
+[[market]]
+ticker = "CHF=X"
+title = "USD/CHF"
+category = "FX"
+units = "CHF per USD"
+
+[[market]]
+ticker = "CAD=X"
+title = "USD/CAD"
+category = "FX"
+units = "CAD per USD"
+
+[[market]]
+ticker = "^DJI"
+title = "Dow Jones Industrial Average"
+category = "Equities"
+units = "index"
+
+[[market]]
+ticker = "^VIX"
+title = "CBOE Volatility Index"
+category = "Volatility"
+units = "index"
+
+[[market]]
+ticker = "QQQ"
+title = "Invesco QQQ Trust"
+category = "ETF"
+units = "USD"
+
+[[market]]
+ticker = "IWM"
+title = "iShares Russell 2000 ETF"
+category = "ETF"
+units = "USD"
+
+[[market]]
+ticker = "BND"
+title = "Vanguard Total Bond Market ETF"
+category = "Bond ETF"
+units = "USD"
+
+[[market]]
+ticker = "IEF"
+title = "iShares 7-10 Year Treasury Bond ETF"
+category = "Bond ETF"
+units = "USD"
+
+[[market]]
+ticker = "SHY"
+title = "iShares 1-3 Year Treasury Bond ETF"
+category = "Bond ETF"
+units = "USD"
+
+[[market]]
+ticker = "LQD"
+title = "iShares iBoxx $ Investment Grade Corporate Bond ETF"
+category = "Bond ETF"
+units = "USD"
+
+[[market]]
+ticker = "HYG"
+title = "iShares iBoxx $ High Yield Corporate Bond ETF"
+category = "High Yield ETF"
+units = "USD"
+
+[[market]]
+ticker = "JNK"
+title = "SPDR Bloomberg High Yield Bond ETF"
+category = "High Yield ETF"
+units = "USD"
